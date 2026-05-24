@@ -66,6 +66,6 @@ python main.py
 
 # WARNING
 
-This repository intentionally contains suspicious patterns for testing purposes.
+This repository intentionally contains suspicious patterns for testing purposes in our college Capstone Project.
 
 Do NOT use in production environments.
